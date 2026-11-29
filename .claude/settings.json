@@ -1,0 +1,13 @@
+{
+  "extraKnownMarketplaces": {
+    "quantumlynx-skills": {
+      "source": {
+        "source": "github",
+        "repo": "QuantumLynx/claude-skills"
+      }
+    }
+  },
+  "enabledPlugins": {
+    "travel-planner@quantumlynx-skills": true
+  }
+}
