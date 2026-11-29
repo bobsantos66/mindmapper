@@ -739,8 +739,7 @@
     "source": "https://mixkit.co/free-sound-effects/transition/ #166 Fast small sweep transition",
     "licence": "Mixkit Free SFX licence (commercial OK, no redistribution as-is)",
     "licensed": true,
-    "mixkit_id": "166",
-    "review": "listen: picked by envelope (rising swoosh, peak at 0.25 s), not yet confirmed by ear as an iMessage-like send"
+    "mixkit_id": "166"
   },
   "paper-flip": {
     "file": "cc0-paper-flip.wav",
