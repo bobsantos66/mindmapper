@@ -1,0 +1,13 @@
+{
+  "enabledPlugins": {
+    "audio-production@danielrosehill": true
+  },
+  "extraKnownMarketplaces": {
+    "danielrosehill": {
+      "source": {
+        "source": "github",
+        "repo": "danielrosehill/Claude-Code-Plugins"
+      }
+    }
+  }
+}
