@@ -13,7 +13,7 @@ Itens entre [colchetes] precisam ser preenchidos ou confirmados antes do envio.
 
 ## 2 · O número
 **Título:** 10 etapas em 2027
-**Linha:** Mais uma exposição entra no circuito. O campo de negócios do agro cearense cresce.
+**Linha:** Mais uma exposição entra no circuito, e o campo de negócios do agro cearense fica maior.
 
 ## 3 · Os pilares
 **Título:** Quatro pilares sustentam o circuito
@@ -21,12 +21,12 @@ Itens entre [colchetes] precisam ser preenchidos ou confirmados antes do envio.
 - **Governança:** FAEC, Governo e prefeituras na mesma mesa
 - **Marca:** Uma identidade para as exposições do Ceará
 - **Credibilidade:** Julgamento e premiação em que o produtor confia
-**Provocação (rodapé):** Quem apoia uma marca confiável apresenta ao produtor um parceiro confiável.
+**Provocação (rodapé):** Patrocinar um circuito em que o produtor confia é chegar até ele com a confiança já construída.
 
 ## 4 · A voz do presidente
 **Citação:** "Queremos profissionalizar as exposições no Ceará, com foco na geração de negócios e premiações. A prioridade são os produtores rurais."
 **Autoria:** Amílcar Silveira, presidente da FAEC
-**Linha de ligação:** Produtor no centro. O mesmo ponto de partida do Banco do Nordeste.
+**Linha de ligação:** O produtor no centro também é o ponto de partida do Banco do Nordeste.
 
 ## 5 · O que o circuito entrega
 **Título:** Onde o produtor pisa, o negócio acontece
@@ -37,11 +37,11 @@ Itens entre [colchetes] precisam ser preenchidos ou confirmados antes do envio.
 
 ## 6 · Resultados 2026
 **Título:** 6.494 animais julgados em 2026
-**Linha:** Nove etapas, oito municípios, uma pista só.
+**Linha:** Foram nove etapas em oito municípios.
 - **1.183** animais na maior etapa, a Expoagro Crateús
 - **1.376** Santa Inês, a raça mais julgada
 - **2.834** ovinos · **1.907** caprinos · **1.753** bovinos
-**Provocação:** Cada animal na pista tem um produtor por trás. Cada produtor tem um próximo investimento.
+**Provocação:** Por trás de cada animal julgado há um produtor. E produtor que quer crescer precisa de parceiro para o próximo passo.
 
 ## 7 · Calendário
 **Título:** Dez etapas em 2027
@@ -51,9 +51,9 @@ Itens entre [colchetes] precisam ser preenchidos ou confirmados antes do envio.
 
 ## 8 · A sinergia com o Banco do Nordeste
 **Título:** O agro é uma das maiores frentes do Banco do Nordeste. A pista é onde ele acontece.
-- Desenvolvimento regional tem endereço: os municípios do circuito.
-- Fomento tem hora certa: quando o produtor decide o próximo passo.
-- Crédito chega melhor perto de quem produz.
+- O desenvolvimento regional acontece nos municípios por onde o circuito passa.
+- O fomento encontra o produtor quando ele está decidindo o próximo passo.
+- Perto de quem produz, a conversa sobre crédito começa mais fácil.
 **Pergunta de fechamento:** E se a conversa sobre crédito rural acontecesse no recinto, ao lado do animal premiado?
 
 ## 9 · O que o Banco do Nordeste leva
@@ -66,7 +66,7 @@ Itens entre [colchetes] precisam ser preenchidos ou confirmados antes do envio.
 
 ## 10 · Fecho
 **Título:** Entre no circuito
-**Linha:** Dez etapas em 2027. Um banco do tamanho do Nordeste ao lado de quem produz.
+**Linha:** São dez etapas em 2027, com um banco do tamanho do Nordeste ao lado de quem produz.
 **Chamada:** Vamos conversar sobre 2027. [contato do responsável comercial]
 
 ---
