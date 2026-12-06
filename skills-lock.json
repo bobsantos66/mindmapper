@@ -56,6 +56,13 @@
       "source": "plugin87/ux-ui-agent-skills",
       "sourceType": "github"
     },
+    "c-level-squad": {
+      "commit": "cd5e7985d7886e617e6c84cb4156d35e1b5c69df",
+      "computedHash": "62103f2af0940f8eac2b95bb0a85659fa7fea32fbb66d59237302111f0d73fb8",
+      "skillPath": "c-level-squad/SKILL.md",
+      "source": "ohmyjahh/xquads-squads",
+      "sourceType": "github"
+    },
     "canvas-design": {
       "commit": "f8bf8cab697714b02956d2d363631e4ee9547927",
       "computedHash": "1c3f17b885db2db32e922904516156e07e18c75d63a85789de36176922035e11",
