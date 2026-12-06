@@ -28,6 +28,13 @@
       "source": "delphi-ai/animate-skill",
       "sourceType": "github"
     },
+    "animate-skill": {
+      "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "computedHash": "e0f4e1da0a85585cd9d85d4f6608e584f863108b93a99191ac0a84a5f83b6de1",
+      "skillPath": "skills/animate-skill/SKILL.md",
+      "source": "podo/design-agent-skills",
+      "sourceType": "github"
+    },
     "brainstorming": {
       "commit": "22f0b463e7a5e579904dd6211a520321035526f7",
       "computedHash": "a7424777b7f81e3eb9b4556d29fe233553736d8255780d3e1feea190fef61fef",
@@ -47,6 +54,13 @@
       "computedHash": "1b32dbacd3d332602de9fba0dc1d3515943db5b3d6be613d4aa8031f2e52a7cb",
       "skillPath": ".claude/skills/brandkit/SKILL.md",
       "source": "plugin87/ux-ui-agent-skills",
+      "sourceType": "github"
+    },
+    "canvas-design": {
+      "commit": "f8bf8cab697714b02956d2d363631e4ee9547927",
+      "computedHash": "1c3f17b885db2db32e922904516156e07e18c75d63a85789de36176922035e11",
+      "skillPath": "seed_skills/canvas-design/SKILL.md",
+      "source": "dp-archive/archive",
       "sourceType": "github"
     },
     "cavecrew": {
@@ -154,6 +168,13 @@
       "source": "meodai/skill.color-expert",
       "sourceType": "github"
     },
+    "css-animation-skill": {
+      "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "computedHash": "e55b91503580a30fa7bf38b0701f9e7f0f6b0f0ec9fe05cb9e96c358e204768b",
+      "skillPath": "skills/css-animation-skill/SKILL.md",
+      "source": "podo/design-agent-skills",
+      "sourceType": "github"
+    },
     "dark-pattern-audit": {
       "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
       "computedHash": "d1a1208918cdebf99ab4a098f9a4d5811bf1fbfd86ecaf48169734cacc483920",
@@ -208,6 +229,13 @@
       "computedHash": "7bc223e2aafbdbf6e50ea243ba6ef67fe432bb069ab439fea0390795dac0bf7f",
       "skillPath": "skills/find-skills/SKILL.md",
       "source": "vercel-labs/skills",
+      "sourceType": "github"
+    },
+    "format-storybook": {
+      "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "computedHash": "e562c48269dd7679257f69e40c61c1db0719713bcb09380b728499aeea24a6b8",
+      "skillPath": "skills/format-storybook/SKILL.md",
+      "source": "podo/design-agent-skills",
       "sourceType": "github"
     },
     "impeccable": {
@@ -273,11 +301,25 @@
       "source": "JuliusBrussee/caveman",
       "sourceType": "github"
     },
+    "mobile-app-design": {
+      "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "computedHash": "5963b42cc3e19d39088d0c5a5fe0c045fa432984543a79575251232911cd1db7",
+      "skillPath": "skills/mobile-app-design/SKILL.md",
+      "source": "podo/design-agent-skills",
+      "sourceType": "github"
+    },
     "openfilm": {
       "commit": "715c3a6e46b11a0b3ee038e8f7b3e3b4e19c5c36",
       "computedHash": "11849765a5732cb67fa73f1ae58380102d96b84a265c1d4f65a411d5d45a84ff",
       "skillPath": "skills/openfilm/SKILL.md",
       "source": "openfilm/openfilm",
+      "sourceType": "github"
+    },
+    "p5js-hermes": {
+      "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "computedHash": "d5684b5a9c8a1a6bbbea96d6eec288ac57279b3eb669ecd549f608c367540e1d",
+      "skillPath": "skills/p5js-hermes/SKILL.md",
+      "source": "podo/design-agent-skills",
       "sourceType": "github"
     },
     "paper-cut-motion": {
@@ -292,6 +334,13 @@
       "computedHash": "709db1dfde3fe3baa362ecdb3f1f3c0be27587358242737dfa4ca82a23744269",
       "skillPath": "skills/safe-refactor/SKILL.md",
       "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "shader-dev": {
+      "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "computedHash": "7b1b124ac45104370db9f5627076e648c7c7c7a4574431f7c71c119044da6eb0",
+      "skillPath": "skills/shader-dev/SKILL.md",
+      "source": "podo/design-agent-skills",
       "sourceType": "github"
     },
     "short-form-trend-research": {
@@ -320,6 +369,13 @@
       "computedHash": "5fa48d8d44e476bd633b0dc856b8342a715b5d5416b01778df5d6245b360c9df",
       "skillPath": "skills/surgical-patch/SKILL.md",
       "source": "JuliusBrussee/caveman",
+      "sourceType": "github"
+    },
+    "taste-skill": {
+      "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "computedHash": "9dfcbe4350a8116ce659aad192d864eb32659c7d9c1606c308c71634c76eb4d1",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "source": "podo/design-agent-skills",
       "sourceType": "github"
     },
     "theme-factory": {
@@ -425,6 +481,13 @@
       "computedHash": "7a081b86fd5068d3ca2c4d9c059956634feff65ccbf1c39c3d34a6e5d0971139",
       "skillPath": "skills/web-artifacts-builder/SKILL.md",
       "source": "anthropics/skills",
+      "sourceType": "github"
+    },
+    "wiggle-claude-skill": {
+      "commit": "509f37f0cce3d8e20ae3addb8a4873f1726dadf1",
+      "computedHash": "b12bde50008ded4174cbe014c79f9375a0825e08ae3ddebea0424e8d238b1aeb",
+      "skillPath": "skills/wiggle-claude-skill/SKILL.md",
+      "source": "podo/design-agent-skills",
       "sourceType": "github"
     },
     "wireframe-skill": {
