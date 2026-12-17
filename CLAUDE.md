@@ -16,6 +16,18 @@ Para qualquer skill do Painel que não esteja na tabela abaixo: procure na lista
 - Chamar `anthropic-skills:sg-truth-protocol` em toda sessão antes de responder (preferência do usuário).
 - Responder em português do Brasil, direto, sem enrolação.
 
+## Memória do projeto no Google Drive (sem provedor)
+
+A memória durável fica em arquivos na pasta "Memória SG" do Drive do usuário (hoje existe só a pasta de teste
+"Memória SG (teste)"; a pasta definitiva ainda não foi criada). Não usar o `claude-mem` (decisão do usuário: sem provedor).
+
+- **Início de tarefa em um projeto:** procurar a memória do projeto no Drive (`search_files` por título) e ler antes de trabalhar. Se não existir, dizer isso; não inventar.
+- **Fim de tarefa:** se houve decisão, fato durável, restrição ou lição, **propor** a atualização com o texto exato e **esperar aprovação**. Nunca gravar sem o "sim" do usuário.
+- **Formato:** um Google Doc por arquivo de memória. Editar no lugar pela ferramenta do Google Docs (`insertText` / `replaceAllText`). O `.md` puro não é editável no lugar pelo Drive (`update_file` só muda metadados); não usar para memória que muda.
+- **Nunca gravar:** segredos, chaves, tokens, senhas ou dados pessoais/sensíveis de clientes.
+- O conector do Drive pode recusar alterar arquivos que não foram criados por ele. Se recusar, avisar o usuário em vez de contornar.
+- Se a sessão não tiver as ferramentas do Drive, avisar e propor o texto da memória no chat para o usuário colar.
+
 ## Mapa Painel -> nome real (tema 09 Pesquisa e Educação, conferido na sessão de 2026-12-02)
 
 Pesquisa na web:
