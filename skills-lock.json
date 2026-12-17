@@ -161,6 +161,13 @@
       "source": "vercel-labs/skills",
       "sourceType": "github"
     },
+    "i-have-adhd": {
+      "commit": "658a9d0ff51e087300d864d8fa3569426337f997",
+      "computedHash": "ed8a5a24b2cdcb2097e582aea04729f82bef426401428f0a0bf5364606ca793d",
+      "skillPath": "skills/i-have-adhd/SKILL.md",
+      "source": "ayghri/i-have-adhd",
+      "sourceType": "github"
+    },
     "impeccable": {
       "commit": "cfb0d62797d030848cb58e644602b98b09865868",
       "computedHash": "560649b1cee3de91eb405b06b45ea351f4bd512bcc51c48f8beb3bf5b45f37e7",
