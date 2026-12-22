@@ -15,6 +15,7 @@ Para qualquer skill do Painel que não esteja na tabela abaixo: procure na lista
 ## Regra fixa de resposta
 - Chamar `sg-truth-protocol:sg-truth-protocol` em toda sessão antes de responder (preferência do usuário).
 - Responder em português do Brasil, direto, sem enrolação.
+- Chamar `sg-propag:sg-revisao-ortografica` antes de entregar peça ou texto para cliente (preferência do usuário).
 
 ## Skills por gatilho (usar só quando o pedido for daquele tipo)
 
