@@ -35,28 +35,28 @@ Para qualquer skill do Painel que não esteja na tabela abaixo: procure na lista
 
 Pesquisa na web:
 - deep-research -> `anthropic-skills:deep-research`
-- deep-research-synthesizer -> `anthropic-skills:deep-research-synthesizer`
-- last30days -> `anthropic-skills:last30days`
-- account-research -> `anthropic-skills:account-research`
+- deep-research-synthesizer -> `deep-research-synthesizer:deep-research-synthesizer`
+- last30days -> `last30days:last30days`
+- account-research -> `account-research`
 - firecrawl, firecrawl-search, -scrape, -crawl, -map, -download, -monitor, -parse, -agent, -research-index -> `firecrawl:<nome>`
 - apify-ultimate-scraper -> `apify:apify-ultimate-scraper`
 - felo-web-fetch, felo-x-search -> `felo-skills:<nome>` (status "testando")
 - voz-do-cliente -> `copyos:voz-do-cliente`
 
 Checagem e pensamento crítico:
-- fact-checker -> `anthropic-skills:fact-checker`
+- fact-checker -> `fact-checker:fact-checker`
 - checagem-de-alegacoes -> `copyos:checagem-de-alegacoes`
-- discernment-nudge -> `anthropic-skills:discernment-nudge`
+- discernment-nudge -> `discernment-nudge:discernment-nudge`
 - SG Truth Protocol -> `sg-truth-protocol:sg-truth-protocol`
 
 Documentos:
-- doc-extract -> `anthropic-skills:doc-extract`
+- doc-extract -> `doc-extract:doc-extract`
 - adobe-document-review -> `adobe-for-creativity:adobe-document-review`
 - open (PDF Viewer), view-pdf -> `pdf-viewer:open`, `pdf-viewer:view-pdf`
 - felo-livedoc -> `felo-skills:felo-livedoc` (status "testando")
 
 Estudo:
-- academy-guide -> `anthropic-skills:academy-guide`
+- academy-guide -> `academy-guide:academy-guide`
 
 Sem equivalente na sessão: `skille43`. Desativadas no Painel: `file-reading`, `pdf-reading`. `Manim` não é skill.
 
