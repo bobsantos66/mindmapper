@@ -13,8 +13,23 @@ mas com **prefixo no nome**. O Painel usa o nome solto; a ferramenta `Skill` exi
 Para qualquer skill do Painel que não esteja na tabela abaixo: procure na lista da sessão por nome terminando em `:<nome>`.
 
 ## Regra fixa de resposta
-- Chamar `anthropic-skills:sg-truth-protocol` em toda sessão antes de responder (preferência do usuário).
+- Chamar `sg-truth-protocol:sg-truth-protocol` em toda sessão antes de responder (preferência do usuário).
 - Responder em português do Brasil, direto, sem enrolação.
+
+## Skills por gatilho (usar só quando o pedido for daquele tipo)
+
+| Quando o pedido for | Skill |
+|---|---|
+| Negócio ou projeto novo, sem brief | `copyos:briefing-inteligente` |
+| Planejamento de campanha | `sg-propag:sg-planejamento` |
+| Pesquisa de mercado | `sg-propag:sg-pesquisas` |
+| Copy de venda (anúncio, página, VSL, e-mail) | `copyos:copy-de-conversao` |
+| Redação em geral | `sg-propag:sg-redacao` |
+| Direção de arte | `sg-propag:sg-direcao-de-arte` |
+| Plano de mídia | `sg-propag:sg-midia` |
+| Proposta comercial | `sg-propag:sg-propostas` |
+| Promessa ou número em peça | `copyos:checagem-de-alegacoes` |
+| Revisão ortográfica antes de entregar | `sg-propag:sg-revisao-ortografica` |
 
 ## Mapa Painel -> nome real (tema 09 Pesquisa e Educação, conferido na sessão de 2026-12-02)
 
@@ -32,7 +47,7 @@ Checagem e pensamento crítico:
 - fact-checker -> `anthropic-skills:fact-checker`
 - checagem-de-alegacoes -> `copyos:checagem-de-alegacoes`
 - discernment-nudge -> `anthropic-skills:discernment-nudge`
-- SG Truth Protocol -> `anthropic-skills:sg-truth-protocol`
+- SG Truth Protocol -> `sg-truth-protocol:sg-truth-protocol`
 
 Documentos:
 - doc-extract -> `anthropic-skills:doc-extract`
