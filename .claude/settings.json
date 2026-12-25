@@ -1,12 +1,20 @@
 {
   "enabledPlugins": {
-    "ecc@ecc": true
+    "ecc@ecc": true,
+    "example-skills@anthropic-agent-skills": true,
+    "claude-api@anthropic-agent-skills": true
   },
   "extraKnownMarketplaces": {
     "ecc": {
       "source": {
         "source": "github",
         "repo": "affaan-m/ECC"
+      }
+    },
+    "anthropic-agent-skills": {
+      "source": {
+        "source": "github",
+        "repo": "anthropics/skills"
       }
     }
   }
