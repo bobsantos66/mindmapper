@@ -1,0 +1,5 @@
+interface:
+  display_name: "ReelCue"
+  short_description: "Choose a music direction or score a video to picture"
+  default_prompt: "Use $reelcue to watch my video and help me choose a music direction."
+
