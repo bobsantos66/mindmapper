@@ -1,0 +1,14 @@
+interface:
+  display_name: SG Gouache Painting
+  short_description: Transforme fotografias em pinturas guache
+  default_prompt: Use $sg-gouache-painting para transformar a fotografia anexada em
+    uma pintura guache, preservando sua identidade e composição.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
