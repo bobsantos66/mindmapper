@@ -1,0 +1,14 @@
+interface:
+  display_name: SG Core Protocol
+  short_description: Auditoria factual, execução e qualidade SG
+  default_prompt: Use $sg-core-protocol para verificar a precisão, a execução e a
+    qualidade desta entrega.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
