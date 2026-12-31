@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Provenance — pré-lançamento em Aquiraz</title>
+<meta name="description" content="Provenance, em Aquiraz: condomínio rural em pré-lançamento. Cadastre seu interesse.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<button class="menu-btn" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="menu" hidden>
+  <span></span><span></span><span></span>
+</button>
+<nav id="menu" class="menu" aria-label="Principal" hidden>
+  <a href="#home">Home</a>
+  <a href="#espacos">Espaços</a>
+  <a href="#amenities">Amenities</a>
+  <a href="#cadastro">Cadastro</a>
+</nav>
+
+<main>
+  <section id="home" class="page home" aria-labelledby="t-home">
+    <img class="home-photo" src="assets/home.webp" alt="Casal a cavalo em uma alameda arborizada">
+    <div class="home-panel">
+      <h1 id="t-home" tabindex="-1">Toda boa história<br>tem origem.<br>Venha começar a sua.</h1>
+      <p>O Provenance, em Aquiraz, está em pré-lançamento. Cadastre-se para conhecer o primeiro Condomínio Rural de Alto Luxo com a WS Academy.</p>
+    </div>
+    <img class="home-logo" src="assets/btb-branco.png" alt="BTB Engenharia">
+    <small class="disclaimer">Imagens meramente ilustrativas.</small>
+  </section>
+
+  <section id="espacos" class="page espacos" aria-labelledby="t-espacos">
+    <figure class="espacos-photo">
+      <img src="assets/espacos.webp" alt="Vista aérea do Provenance: lago, clube com piscina e quadras. Marca Provenance, onde a terra tem memória">
+      <figcaption class="disclaimer">Imagens meramente ilustrativas.</figcaption>
+    </figure>
+    <div class="espacos-text">
+      <h2 id="t-espacos" tabindex="-1">Pra quem ama fazenda,<br>mas não abre mão do conforto.</h2>
+      <p>No Aquiraz, a BTB Engenharia projetou um empreendimento onde a exclusividade passa a ter outro significado.<br>
+      Um lugar de campo, com alamedas arborizadas, completa infraestrutura equestre com Hipismo e a WS Academy de Vaquejada, trilhas para Triathlon, Clube de Raquetes, Club House com piscina, Promenade no lago, Fazendinha, Spa Wellness Club, Pátio de Lojas, Arena de Leilões, Beauty Space, Pavilhões de Eventos e muitos espaços para você descobrir.</p>
+      <ul>
+        <li><strong>Villas</strong>espaços com 750&nbsp;m²</li>
+        <li><strong>Quintas</strong>espaços com 1.500&nbsp;m²</li>
+        <li><strong>Estâncias</strong>espaços a partir de 3.000&nbsp;m²</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="amenities" class="page amenities" aria-labelledby="t-amenities">
+    <header>
+      <p>A cerca de 30 minutos de distância, o tempo muda de ritmo.</p>
+      <h2 id="t-amenities" tabindex="-1">Longe de barulho, perto de Fortaleza.</h2>
+    </header>
+    <div class="trio">
+      <figure>
+        <img src="assets/ws-academy.webp" alt="Amazona contornando um tambor da WS Academy. Imagem ilustrativa">
+        <figcaption><strong>WS Academy.</strong> Aqui a exclusividade tem endereço certo. A tradição da vaquejada ensinada na primeira unidade do Brasil.</figcaption>
+      </figure>
+      <figure>
+        <img src="assets/lagoa.webp" alt="Casal junto a uma fogueira à beira da lagoa ao entardecer. Imagem ilustrativa">
+        <figcaption>Uma manhã de caminhada.<br>Uma tarde de quadra.<br>Um fim de dia à beira da lagoa.<br><strong>Tudo no mesmo endereço.</strong></figcaption>
+      </figure>
+      <figure>
+        <img src="assets/spa.webp" alt="Spa com sauna, ducha e espreguiçadeiras. Imagem ilustrativa">
+        <figcaption>SPA Wellness Club, Cromoterapia, Wakeboard, Trilhas, Beauty Space, Arena de Leilões e Fazendinha.<br><strong>Seja bem-vindo ao Provenance.</strong></figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section id="cadastro" class="page cadastro" aria-labelledby="t-cadastro">
+    <div class="brand">
+      <img class="brand-mark" src="assets/provenance.webp" alt="Provenance — onde a terra tem memória">
+      <h2 id="t-cadastro" tabindex="-1">Cadastre-se e seja um dos primeiros a conhecer o Provenance.</h2>
+    </div>
+    <form id="lead">
+      <label><span class="sr">Nome</span><input name="nome" placeholder="Nome" autocomplete="name" required></label>
+      <label><span class="sr">WhatsApp</span><input name="whatsapp" type="tel" placeholder="WhatsApp" autocomplete="tel" inputmode="tel" required pattern="[\d\s\(\)\+\-]{10,20}" title="DDD e número, por exemplo (85) 90000-0000"></label>
+      <label><span class="sr">E-mail</span><input name="email" type="email" placeholder="E-mail" autocomplete="email" required></label>
+      <fieldset>
+        <legend>Interesse (opcional)</legend>
+        <label><input type="radio" name="interesse" value="villas"> Villas (750&nbsp;m²)</label>
+        <label><input type="radio" name="interesse" value="quintas"> Quintas (1.500&nbsp;m²)</label>
+        <label><input type="radio" name="interesse" value="estancias"> Estâncias (a partir de 3.000&nbsp;m²)</label>
+        <label><input type="radio" name="interesse" value="indefinido"> Ainda não sei</label>
+      </fieldset>
+      <label class="consent"><input type="checkbox" name="consentimento" required> Concordo em receber contato da TRIIO Imobiliária e da BTB Engenharia sobre o Provenance por WhatsApp, e-mail e telefone.</label>
+      <p class="status" role="status"></p>
+    </form>
+    <div class="actions">
+      <button type="submit" form="lead" class="cta">Cadastrar meu interesse</button>
+      <div class="logos">
+        <img src="assets/btb.png" alt="BTB Engenharia">
+        <img src="assets/triio.png" alt="TRIIO — imóvel, investimento, inovação">
+      </div>
+    </div>
+  </section>
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
