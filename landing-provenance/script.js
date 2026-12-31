@@ -14,43 +14,86 @@ function fit() {
 addEventListener('resize', fit);
 fit();
 
+const main = document.querySelector('main');
 const pages = [...document.querySelectorAll('.page')];
 const btn = document.querySelector('.menu-btn');
 const menu = document.getElementById('menu');
+const calm = matchMedia('(prefers-reduced-motion: reduce)');
+const staged = () => document.documentElement.classList.contains('palco');
+let current = 0;
+
+// Elementos que entram em sequência em cada tela.
+pages.forEach(page => {
+  page.querySelectorAll('.home-panel p, .home-logo, .espacos h2, .espacos-text p, .espacos li, .amenities header > *, .trio figcaption, .brand > *, form > label, fieldset, .actions > *')
+    .forEach((el, i) => { el.dataset.a = ''; el.style.setProperty('--i', i); });
+});
+document.querySelectorAll('.trio img').forEach((img, n) => img.style.setProperty('--n', n));
+
+function update() {
+  const h = innerHeight;
+  const pos = main.scrollTop / (main.clientHeight || 1);
+  current = 0;
+  pages.forEach((page, i) => {
+    const top = staged() ? (i - pos) : page.getBoundingClientRect().top / h;
+    page.style.setProperty('--c', staged() ? Math.min(Math.max(pos - i, 0), 1) : 0);
+    if (top < .6) page.classList.add('in');
+    else if (top >= .98) page.classList.remove('in');
+    if (top < .5) current = i;
+  });
+  menu.querySelectorAll('a').forEach((a, i) => {
+    if (i === current) a.setAttribute('aria-current', 'page');
+    else a.removeAttribute('aria-current');
+  });
+}
+
+function go(i, smooth = true) {
+  const behavior = smooth && !calm.matches ? 'smooth' : 'instant';
+  if (staged()) main.scrollTo({ top: i * main.clientHeight, behavior });
+  else pages[i].scrollIntoView({ behavior });
+}
+const fromHash = () => Math.max(pages.findIndex(p => '#' + p.id === location.hash), 0);
 
 function setMenu(open) {
   menu.hidden = !open;
   btn.setAttribute('aria-expanded', open);
   btn.setAttribute('aria-label', open ? 'Fechar menu' : 'Abrir menu');
-  document.querySelector('main').inert = open;
-  if (open) menu.querySelector('[aria-current]').focus();
-}
-
-function show(focus) {
-  const page = pages.find(p => '#' + p.id === location.hash) || pages[0];
-  pages.forEach(p => { p.hidden = p !== page; });
-  menu.querySelectorAll('a').forEach(a => {
-    if (a.hash === '#' + page.id) a.setAttribute('aria-current', 'page');
-    else a.removeAttribute('aria-current');
-  });
-  document.body.dataset.page = page.id;
-  scrollTo(0, 0);
-  document.body.scrollTop = 0;
-  if (focus) page.querySelector('[tabindex="-1"]').focus({ preventScroll: true });
+  if (open) menu.querySelector('[aria-current]')?.focus();
 }
 
 btn.hidden = false;
 btn.addEventListener('click', () => setMenu(menu.hidden));
 menu.addEventListener('click', e => {
-  if (!e.target.closest('a')) return;
+  const link = e.target.closest('a');
+  if (!link) return;
+  e.preventDefault();
   setMenu(false);
-  if (e.target.hash === location.hash) show(true);
+  try { history.replaceState(null, '', link.hash); } catch {}
+  go([...menu.children].indexOf(link));
+});
+document.querySelector('.next').addEventListener('click', () => go(1));
+addEventListener('pointerdown', e => {
+  if (!menu.hidden && !menu.contains(e.target) && !btn.contains(e.target)) setMenu(false);
 });
 addEventListener('keydown', e => {
   if (e.key === 'Escape' && !menu.hidden) { setMenu(false); btn.focus(); }
 });
-addEventListener('hashchange', () => { setMenu(false); show(true); });
-show(false);
+// Foco por teclado em uma tela encoberta traz essa tela para a frente.
+main.addEventListener('focusin', e => {
+  const i = pages.indexOf(e.target.closest('.page'));
+  if (staged() && i !== Math.round(main.scrollTop / main.clientHeight)) go(i);
+});
+// Movimento leve da foto da Home com o mouse.
+pages[0].addEventListener('pointermove', e => {
+  if (calm.matches || e.pointerType !== 'mouse') return;
+  const scene = pages[0].querySelector('.home-scene');
+  scene.style.setProperty('--mx', (0.5 - e.clientX / innerWidth) * 24 + 'px');
+  scene.style.setProperty('--my', (0.5 - e.clientY / innerHeight) * 14 + 'px');
+});
+document.addEventListener('scroll', update, { capture: true, passive: true });
+addEventListener('resize', update);
+addEventListener('hashchange', () => go(fromHash()));
+addEventListener('load', () => { if (location.hash) go(fromHash(), false); update(); });
+requestAnimationFrame(() => requestAnimationFrame(update));
 
 const form = document.getElementById('lead');
 const status = form.querySelector('.status');
