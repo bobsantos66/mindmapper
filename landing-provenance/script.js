@@ -1,6 +1,19 @@
 // URL que recebe os cadastros (POST JSON). Vazio = demonstração: nada é enviado.
 const ENDPOINT = '';
 
+// Celular (toque e tela estreita) usa o layout vertical; o resto vê o quadro 16:9.
+const phone = matchMedia('(pointer: coarse) and (max-width: 600px)');
+function fit() {
+  const root = document.documentElement;
+  root.classList.toggle('palco', !phone.matches);
+  const k = Math.min(innerWidth / 1920, innerHeight / 1080);
+  root.style.setProperty('--k', k);
+  root.style.setProperty('--dx', (innerWidth - 1920 * k) / 2 + 'px');
+  root.style.setProperty('--dy', (innerHeight - 1080 * k) / 2 + 'px');
+}
+addEventListener('resize', fit);
+fit();
+
 const pages = [...document.querySelectorAll('.page')];
 const btn = document.querySelector('.menu-btn');
 const menu = document.getElementById('menu');
@@ -22,6 +35,7 @@ function show(focus) {
   });
   document.body.dataset.page = page.id;
   scrollTo(0, 0);
+  document.body.scrollTop = 0;
   if (focus) page.querySelector('[tabindex="-1"]').focus({ preventScroll: true });
 }
 
